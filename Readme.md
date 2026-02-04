@@ -10,3 +10,8 @@
 [University of California, Berkeley](https://www.berkeley.edu/)
 
 [Columbia University](https://www.columbia.edu/)
+
+##  Professional Interests 
+
+Renewable Energy; Energy Democracy; Smart Grid Technology
+
