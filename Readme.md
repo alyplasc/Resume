@@ -1,12 +1,12 @@
-## Alyssa Plascencia 
+##   Alyssa Plascencia 
 
 
+<img src="AlyssaHeadshot.png" alt="Alyssa Headshot" width="200" height="auto">  
 
-![image](Alyssa Fave 1.jpg)
 
 
 ## Education 
 
-[University of California, Berkeley] (https://www.berkeley.edu/)
+[University of California, Berkeley](https://www.berkeley.edu/)
 
-[Columbia University] (https://www.columbia.edu/)
+[Columbia University](https://www.columbia.edu/)
